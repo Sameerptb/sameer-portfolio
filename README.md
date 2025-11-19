@@ -1,37 +1,138 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🚀 Sameer Portfolio — Modern Developer Portfolio (Next.js + Tailwind)
 
-## Getting Started
+A clean, modern, fully responsive developer portfolio built using Next.js 16, React 19, and Tailwind CSS v4 with Dark/Light mode, smooth animations, and a fully functional contact form (free, no backend).
 
-First, run the development server:
+Live Demo 👉 https://sameerptb.vercel.app
 
-```bash
+🌟 Features
+
+⚛️ Next.js 16 + React 19
+
+🎨 Tailwind CSS v4 (CSS variables + theme tokens)
+
+🌙 Dark/Light mode toggle (with smooth transitions)
+
+📱 Fully responsive layout
+
+✨ Framer Motion animations
+
+📩 Functional Contact Form (AJAX + FormSubmit, free forever)
+
+🧩 Clean component architecture
+
+🔥 SEO-friendly, fast & lightweight
+
+🌐 Deployed on Vercel
+
+🖼 Preview
+Light Mode Dark Mode
+(Add screenshot here) (Add dark screenshot here)
+
+Upload screenshots in GitHub and replace these placeholders.
+
+🛠 Tech Stack
+Frontend
+
+Next.js 16
+
+React 19
+
+TypeScript
+
+Tailwind CSS v4
+
+Framer Motion
+
+Tools
+
+Vercel
+
+FormSubmit (Free Contact API)
+
+Git & GitHub
+
+📁 Project Structure
+src/
+app/
+page.tsx
+layout.tsx
+globals.css
+transition-init.tsx
+
+components/
+Navbar.tsx
+Hero.tsx
+About.tsx
+Skills.tsx
+Experience.tsx
+Projects.tsx
+Contact.tsx
+Footer.tsx
+SectionHeader.tsx
+
+data/
+projects.ts
+
+hooks/
+useDarkMode.ts
+
+public/
+
+🚀 Getting Started (Local Development)
+1️⃣ Clone the repository
+git clone https://github.com/Sameerptb/sameer-portfolio.git
+cd sameer-portfolio
+
+2️⃣ Install dependencies
+npm install
+
+3️⃣ Start the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Your project will run at:
+👉 http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+📩 Contact Form Integration
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project uses FormSubmit (free) with AJAX:
 
-## Learn More
+No backend
 
-To learn more about Next.js, take a look at the following resources:
+No API keys
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Works on any hosting
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Success & error messages included
 
-## Deploy on Vercel
+Messages go directly to:
+📧 sameerhusainp@gmail.com
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+🌍 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# sameer-portfolio
+This project is live on Vercel
+👉 https://sameerptb.vercel.app
+
+To deploy your own version:
+
+Push code to GitHub
+
+Login to https://vercel.com
+
+Import your repo
+
+Deploy in one click
+
+👨‍💻 Author
+
+Sameer Husain Pattambi
+Frontend & Mobile Engineer
+
+📧 Email: sameerhusainp@gmail.com
+
+🌐 Portfolio: https://sameerptb.vercel.app
+
+🐙 GitHub: https://github.com/Sameerptb
+
+⭐ Support
+
+If you like this project, consider giving it a ⭐ star on GitHub — it means a lot!
