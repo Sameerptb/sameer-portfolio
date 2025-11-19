@@ -1,26 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
+
+/* -------------------------------------
+   THEME TOKENS (Tailwind v4 @theme)
+------------------------------------- */
+@theme {
+  --color-brand: #14683A;
+  --color-accent: #FF4B3E;
+
+  --color-bg: white;
+  --color-text: #0F0F0F;
+
+  --dark-color-bg: #0F0F0F;
+  --dark-color-text: white;
+
+  --font-sans: "Inter", sans-serif;
+}
+
+/* -------------------------------------
+   DARK MODE ROOTS
+------------------------------------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  color-scheme: dark;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* -------------------------------------
+   SMOOTH TRANSITIONS (All Elements)
+------------------------------------- */
+html:not(.transition-ready) *, 
+html:not(.transition-ready) {
+  transition: none !important;
+}
+
+html, body, * {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    fill 0.35s ease,
+    stroke 0.35s ease;
+}
+
+/* -------------------------------------
+   BASE STYLES
+------------------------------------- */
+@layer base {
+  body {
+    @apply bg-[--color-bg] text-[--color-text] dark:bg-[--dark-color-bg] dark:text-[--dark-color-text] font-sans scroll-smooth;
+  }
+
+  ::selection {
+    background: var(--color-brand);
+    color: white;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* FORM STYLES */
+input, textarea {
+  @apply border border-gray-200 dark:border-gray-700 
+    rounded-md px-3 py-2 text-sm 
+    bg-[--color-bg] dark:bg-[--dark-color-bg]
+    text-[--color-text] dark:text-[--dark-color-text];
+}
+
+input::placeholder,
+textarea::placeholder {
+  @apply text-gray-400;
+}
+/* FIX for Skills card background overriding in light mode */
+@layer utilities {
+  .skills-card {
+    background-color: var(--color-bg) !important;
+    color: var(--color-text) !important;
+  }
+
+  .dark .skills-card {
+    background-color: #0D1220 !important;
+    color: var(--dark-color-text) !important;
+  }
+}
+/* -----------------------------------------
+   FIX FOR INPUT BACKGROUND IN LIGHT MODE
+-------------------------------------------*/
+@layer utilities {
+  input,
+  textarea {
+    background-color: #f3f4f6 !important; /* light gray */
+    color: var(--color-text) !important;
+  }
+
+  .dark input,
+  .dark textarea {
+    background-color: #1f2937 !important; /* dark gray */
+    color: var(--dark-color-text) !important;
+  }
+
+  /* Placeholder fix */
+  input::placeholder,
+  textarea::placeholder {
+    color: #9ca3af !important;
+  }
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: #6b7280 !important;
+  }
 }
